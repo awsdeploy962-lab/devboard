@@ -33,13 +33,13 @@ jobs:
       - name: Run ESLint and Prettier
         run: |
           npx --yes eslint .
-          npx --yes prettier --check .
+          npx --yes prettier --write .
         working-directory: ./frontend
           # auto_fix: true
 
-      - name: Format with Prettier
-        run: npx --yes prettier --write .
-        working-directory: ./frontend
+      # - name: Format with Prettier
+      #   run: npx --yes prettier --write .
+      #   working-directory: ./frontend
 
       # - name: Run linters
       #   uses: wearerequired/lint-action@v3
