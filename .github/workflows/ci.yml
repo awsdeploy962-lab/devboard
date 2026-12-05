@@ -14,6 +14,10 @@ jobs:
       - name: Check out Git repository
         uses: actions/checkout@v7
 
+      - name: Install Node.js dependencies
+        run: npm ci --legacy-peer-deps
+        working-directory: ./frontend
+
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
