@@ -44,6 +44,7 @@ jobs:
           eslint_command: ./frontend/node_modules/.bin/eslint
           prettier: true
           prettier_command: ./frontend/node_modules/.bin/prettier
+          auto_fix: true
   code: 
     needs: code-lint
     runs-on: ubuntu-latest
