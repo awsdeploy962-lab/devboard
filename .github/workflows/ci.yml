@@ -27,11 +27,7 @@ jobs:
         working-directory: ./frontend
 
       - name: Run linters
-        uses: wearerequired/lint-action@v3
-        with:
-          context: ./frontend
-          eslint: true
-          prettier: true
+        run: npm run lint
   code: 
     needs: code-lint
     runs-on: ubuntu-latest
