@@ -33,8 +33,11 @@ jobs:
       - name: Run linters
         uses: wearerequired/lint-action@v3
         with:
+          context: ./frontend
           eslint: true
+          eslint_command: ./frontend/node_modules/.bin/eslint
           prettier: true
+          prettier_command: ./frontend/node_modules/.bin/prettier
   code: 
     needs: code-lint
     runs-on: ubuntu-latest
