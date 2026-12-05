@@ -27,7 +27,7 @@ jobs:
         working-directory: ./frontend
 
       - name: Install ESLint and Prettier
-        run: npm install --no-save eslint prettier
+        run: npm install --no-save eslint prettier --legacy-peer-deps
         working-directory: ./frontend
 
       - name: Run linters
