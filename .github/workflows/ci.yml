@@ -30,6 +30,12 @@ jobs:
         run: npm install --no-save eslint prettier --legacy-peer-deps
         working-directory: ./frontend
 
+      - name: Run ESLint and Prettier
+        run: |
+          npx --yes eslint .
+          npx --yes prettier --check .
+        working-directory: ./frontend
+
       - name: Run linters
         uses: wearerequired/lint-action@v3
         with:
